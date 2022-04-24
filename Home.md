@@ -1,1 +1,1 @@
-Welcome to the taller01-fsjimenez wiki!
+Esta Wiki tiene como objetivo explicar los fundamentos de la Programación Orientada a Objetos(POO); de manera que funcione como una introducción a esta forma de programar tan importante para un ingeniero informático.
